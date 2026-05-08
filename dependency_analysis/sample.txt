@@ -1,0 +1,5 @@
+Natural Language Processing is a fascinating subset of artificial intelligence.
+We are analyzing this text document right now.
+The root word usually determines the core meaning of the sentence.
+Can computers truly understand syntax?
+Yes, they rely on dependency parsing to map relationships between words.

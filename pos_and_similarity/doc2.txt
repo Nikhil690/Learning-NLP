@@ -1,0 +1,2 @@
+Artificial intelligence relies heavily on machine learning and Natural Language Processing.
+Computers can process human text using libraries such as Scikit-Learn and neural networks.

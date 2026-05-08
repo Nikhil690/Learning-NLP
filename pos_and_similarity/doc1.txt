@@ -1,0 +1,2 @@
+Natural Language Processing (NLP) allows computers to understand and interpret human text.
+We use powerful libraries like spaCy and Scikit-Learn to build amazing artificial intelligence applications!
